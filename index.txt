@@ -1,0 +1,117 @@
+This sounds like you're moving on to the next phase of your bootcamp or course: **forming teams and selecting a final project.**
+
+Since you've just completed the Resume checkpoint, I'll help you transition smoothly into this "Working on a Team" phase. Here's what you need to do right now:
+
+---
+
+### Step 1: Decide Solo or Partner?
+
+**Option A: Find a Partner**
+- Reach out to classmates in your cohort
+- Look for someone with complementary skills (if you're strong in design, find a strong coder)
+- Message them: *"Hey, I really liked your work on [previous project]. Want to team up for the final project?"*
+
+**Option B: Work Alone**
+- This is perfectly acceptable if you prefer to control the entire scope
+- Be honest with yourself about workload and timeline
+
+---
+
+### Step 2: Choose Your Project Topic
+
+Based on common bootcamp final projects, here are **consistent project categories** you can choose from:
+
+| Category | Example Project Ideas |
+|----------|------------------------|
+| **E-Commerce** | Online store, rental platform, marketplace |
+| **Social / Community** | Recipe sharing app, event planner, forum |
+| **Productivity** | Task manager, study timer, habit tracker |
+| **Education** | Quiz app, flashcard tool, coding challenge platform |
+| **Lifestyle** | Fitness tracker, meal planner, travel journal |
+| **Portfolio + CMS** | Personal site with blog admin panel |
+
+**Your task:** Pick ONE topic and give it a working title.
+
+*Example:* "I want to build a **Recipe Sharing App** called 'CuisineConnect'."
+
+---
+
+### Step 3: Inform Your Instructor
+
+Send a quick message to your instructor (Slack, Discord, email, or whatever platform you use).
+
+**Template message:**
+
+> Hi [Instructor's Name],
+>
+> I've completed the Resume checkpoint and am now ready for the "Working on a Team" phase.
+>
+> - **Partner status:** [Working alone / Partnered with @Name]
+> - **Proposed project topic:** [e.g., Task Manager App]
+> - **Working title:** [e.g., "FocusFlow"]
+>
+> Please advise on next steps or if this topic is approved.
+>
+> Thanks!
+
+---
+
+### Step 4: Create a Draft Repository
+
+Even if you haven't written code yet, create a placeholder repository.
+
+**On GitHub:**
+1. Click the green **"New"** button
+2. Repository name: `focusflow-app` (or your project name)
+3. Description: `Final project for [Course Name] - A task manager with Pomodoro timer`
+4. Initialize with a README
+5. Click **"Create repository"**
+
+**In your README.md**, add:
+```markdown
+# Project Title
+
+## Description
+Brief description of your app and what problem it solves.
+
+## Team Members
+- Name 1
+- Name 2 (or "Solo Project")
+
+## Tech Stack
+- Frontend: 
+- Backend: 
+- Database: 
+
+## MVP Features
+- [ ] Feature 1
+- [ ] Feature 2
+- [ ] Feature 3
+```
+
+---
+
+### Quick Checklist for Submission
+
+| Task | Done? |
+|------|-------|
+| Decided solo or partner | ☐ |
+| Chosen project category | ☐ |
+| Picked a working title | ☐ |
+| Messaged instructor | ☐ |
+| Created GitHub repo | ☐ |
+| Added basic README | ☐ |
+
+---
+
+### Next Steps After This
+
+Once your instructor responds, they'll likely:
+1. Approve your project or suggest modifications
+2. Help you scope it appropriately (not too big, not too small)
+3. Possibly assign you to a team if you're solo but want one
+4. Give you a deadline for the first deliverable (wireframes, schema design, etc.)
+
+---
+
+**Which project category are you leaning toward?** If you tell me, I can help you brainstorm features, suggest a tech stack, or even draft a stronger README for your repo.
